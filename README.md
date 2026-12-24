@@ -8,7 +8,7 @@ I build dependable products, lead frontend engineering teams, and use AI as a pr
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Gaurav%20Sinha-2548D9?style=for-the-badge)](https://gavtin.github.io/GAVTIN/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Gaurav%20Sinha-2548D9?style=for-the-badge)](https://gavtin.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gaurav-s-2a7b78421)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/GAVTIN)
 [![X](https://img.shields.io/badge/X-TheDevWhoShips-000000?style=for-the-badge&logo=x)](https://x.com/TheDevWhoShips)
